@@ -7,6 +7,18 @@ what you keep getting wrong turns into a ranked list of what to fix.
 
 Inspired by [Eero Alvar's *How I Use AI to Learn Things*](https://www.youtube.com/watch?v=kzcI5F4tGiU).
 
+## LearnHarness
+
+This repo also has a setup guide for
+[LearnHarness](https://github.com/amosblomqvist/learnharness), a desktop app for
+learning with AI, used here for C++ and operating systems.
+
+- [Set it up and use it](docs/instructions.md) (`setup-learnharness.sh` installs it on an Apple Silicon Mac)
+- [Why the method works](docs/learning.md)
+- [Buttons, shortcuts and commands](docs/keywords.md)
+
+The rest of this README is about the pi setup.
+
 ## The idea it is built on
 
 Alvar's argument, in short: normal learning is many-to-many — every outlet
